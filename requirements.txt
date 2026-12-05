@@ -1,0 +1,6 @@
+statsforecast
+utilsforecast
+pandas
+numpy
+matplotlib
+jupyterlab
